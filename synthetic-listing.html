@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Invented listing example</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://example.test/directory/pine-bookshop",
+      "@type": ["LocalBusiness", "Store"],
+      "name": "Pine Street Bookshop (fictional)",
+      "url": "https://example.test/bookshop",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "12 Example Street",
+        "addressLocality": "Example City",
+        "addressRegion": "MA",
+        "postalCode": "02108",
+        "addressCountry": "US"
+      }
+    },
+    {"@type": "WebPage", "name": "This node is not a listing"}
+  ]
+}
+</script>
+</head>
+<body><h1>Fictional directory fixture</h1></body>
+</html>
