@@ -7,11 +7,11 @@ A small offline example for extracting business names, basic address fields and 
 Use Python 3.10 or newer. There are no third-party packages to install.
 
 ```sh
-python3 listing_parser.py fixtures/synthetic-listing.html
-python3 -m unittest discover -s tests -v
+python3 listing_parser.py synthetic-listing.html
+python3 -m unittest -v test_parser
 ```
 
-The included HTML is invented. Its URLs use the reserved `example.test` domain. To try a file you have permission to process:
+The included synthetic-listing.html is invented. Its URLs use the reserved `example.test` domain. To try a file you have permission to process:
 
 ```sh
 python3 listing_parser.py /path/to/local-listing.html > listings.json
