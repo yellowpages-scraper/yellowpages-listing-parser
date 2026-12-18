@@ -6,8 +6,8 @@ import unittest
 
 from listing_parser import extract
 
-ROOT = Path(__file__).resolve().parents[1]
-FIXTURE = ROOT / 'fixtures' / 'synthetic-listing.html'
+ROOT = Path(__file__).resolve().parent
+FIXTURE = ROOT / 'synthetic-listing.html'
 
 
 def script(data):
